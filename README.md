@@ -1,23 +1,52 @@
-<p align="center"><img src="assets/header.svg" width="100%" alt="Austin Wong: bioengineering, modeling, biosensors" align="top"><br><a href="https://github.com/YoukaiKouhai/OncoMorph-AI"><img src="assets/oncomorph.svg" width="16.66%" alt="OncoMorph AI" align="top"></a><a href="https://github.com/YoukaiKouhai/crispr-trace-decomposer"><img src="assets/crispr.svg" width="16.66%" alt="CRISPR Traces" align="top"></a><a href="https://github.com/YoukaiKouhai/Optimal-LV-Placement-ML"><img src="assets/lv.svg" width="16.66%" alt="LV Placement" align="top"></a><a href="https://github.com/YoukaiKouhai/portable-ecg-education"><img src="assets/ecg.svg" width="16.66%" alt="Portable ECG" align="top"></a><a href="https://github.com/YoukaiKouhai/3d-block-tissue-infill"><img src="assets/infill.svg" width="16.66%" alt="Tissue Infill" align="top"></a><a href="https://github.com/YoukaiKouhai/Project-Portfolio"><img src="assets/portfolio.svg" width="16.66%" alt="Portfolio" align="top"></a><br><a href="https://github.com/YoukaiKouhai?tab=repositories"><img src="assets/notes.svg" width="33.33%" alt="All repositories" align="top"></a><a href="https://youkaikouhai.github.io/YoukaiKouhai/"><img src="assets/clock.svg" width="33.33%" alt="Open the interactive desk" align="top"></a><a href="https://linkedin.com/in/austinwong-bme"><img src="assets/mail.svg" width="33.33%" alt="Message me on LinkedIn" align="top"></a></p>
+<p align="center">
+  <img src="https://youkaikouhai.github.io/my-readme-md-animation/assets/station-sign.svg" width="100%" alt="Austin Wong — biomedical engineering, biosensing, and medical imaging">
+</p>
 
-<p align="center">Pick a book to open a project, or click the clock to <a href="https://youkaikouhai.github.io/YoukaiKouhai/">sit down at the interactive desk</a>.</p>
+<p align="center"><em>Next stop: building useful biomedical tools from experiments, data, and careful design.</em></p>
 
-# 💫 About Me:
-I am an aspiring bioengineer and research assistant with diverse experience in computational modeling, biosensor development, and medical device simulation. Ability to lead projects and collaborate across lab and classroom settings.
+<p align="center">
+  <img src="https://youkaikouhai.github.io/my-readme-md-animation/assets/departure-board.svg" width="100%" alt="Austin Wong's biomedical engineering focus areas">
+</p>
 
-# 💻 Tech Stack:
+## About me
 
-### Languages
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+I’m Austin Wong, a biomedical engineer and Cornell Biomedical Engineering M.Eng. student. My work sits at the intersection of biosensing research, medical imaging, machine learning, and medical-device design.
 
-### ML, Computer Vision & Data
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white)
+I like turning messy experimental or imaging data into reproducible analysis, useful visualizations, and documentation that another person can actually follow. I also enjoy explaining technical ideas clearly, whether I’m working with a research team, tutoring STEM, or designing an educational device.
 
-### Web, Backend & Runtime
-![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=WebAssembly&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
+## Current route
 
-### Tools, Hardware & Platforms
-![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
+- Molecular biosensing research: Python workflows for electrochemical data, assay quality control, troubleshooting, and reproducible documentation.
+- Medical imaging and AI: cardiac CT segmentation and landmark/electrode localization using classical computer-vision baselines and PyTorch/MONAI experiments.
+- Device design: a portable six-lead ECG education system using an AD8232 front end, Arduino sampling, MATLAB filtering, and Python visualization.
+- Quality-minded engineering: risk management, traceability, verification, validation, and technical reporting for medical-device concepts.
 
-### 3D & Design
-![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Krita](https://img.shields.io/badge/Krita-203759?style=for-the-badge&logo=krita&logoColor=EEF37B) ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26.svg?style=for-the-badge&logo=Adobe%20Creative%20Cloud&logoColor=white)
+## Selected stops
+
+| Project | What it explores |
+| --- | --- |
+| [Optimal LV Placement ML](https://github.com/YoukaiKouhai/Optimal-LV-Placement-ML) | Cardiac CT analysis, segmentation masks, centroid extraction, and lead-placement modeling. |
+| [Portable ECG Education](https://github.com/YoukaiKouhai/portable-ecg-education) | A low-cost, outreach-friendly ECG acquisition and visualization system. |
+| [CRISPR Trace Decomposer](https://github.com/YoukaiKouhai/crispr-trace-decomposer) | Estimating CRISPR indel frequencies from paired Sanger sequencing traces. |
+| [Project Portfolio](https://github.com/YoukaiKouhai/Project-Portfolio) | A broader collection of project work and experiments. |
+
+## Toolkit
+
+**Programming and data:** Python, MATLAB, Java, C++, JavaScript, R, Pandas, NumPy, SciPy, Plotly, Dash, Git, and Linux.
+
+**Biomedical engineering:** biosensors, electrochemical measurements, ECG acquisition, bioinstrumentation, biomechanics, medical imaging, segmentation, and device prototyping.
+
+**Research and documentation:** mammalian cell culture, immunostaining, flow cytometry, experimental records, ISO 14971-style risk management, traceability, and verification/validation planning.
+
+## Publication
+
+Co-author on [“Biophysical characterization of spCas9 binding and cleavage using real-time electronic biosensors”](https://doi.org/10.1039/D5SD00227C), *Sensors & Diagnostics* (2026).
+
+## Find me
+
+- [LinkedIn](https://linkedin.com/in/austinwong-bme)
+- [ORCID](https://orcid.org/0000-0003-3936-0823)
+- [Interactive project desk](https://youkaikouhai.github.io/YoukaiKouhai/)
+- [All repositories](https://github.com/YoukaiKouhai?tab=repositories)
+
+<p align="center"><sub>Animated images are hosted separately on <a href="https://github.com/YoukaiKouhai/my-readme-md-animation">my-readme-md-animation</a>; the text above remains ordinary Markdown for accessibility and mobile readers.</sub></p>
